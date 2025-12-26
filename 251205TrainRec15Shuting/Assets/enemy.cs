@@ -13,7 +13,7 @@ public class enemy : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        transform.Translate(Vector3.back * 0.1f);
     }
 
     // ← ここに書く(Update の外)
